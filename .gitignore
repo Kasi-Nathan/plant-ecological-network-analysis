@@ -53,3 +53,12 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# Original scientific dataset
+data/raw/
+
+# Generated datasets
+data/processed/
+
+# Downloaded archives
+*.zip
